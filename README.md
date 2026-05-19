@@ -19,8 +19,8 @@ A browser-based data visualization tool that turns Excel and CSV files into inte
 No build step required. Just open `index.html` in any modern browser.
 
 ```
-git clone https://github.com/<your-username>/dataviz-studio.git
-cd dataviz-studio
+git clone https://github.com/LorenzoDam99/Dataviz-Studio.git
+cd Dataviz-Studio
 # open index.html in your browser
 ```
 
