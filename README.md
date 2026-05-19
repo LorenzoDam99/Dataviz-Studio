@@ -45,7 +45,3 @@ A sample dataset (`sample_sales_data.xlsx`) is included to try the tool immediat
 | [Inter](https://rsms.me/inter/) | Font |
 
 All libraries are loaded from CDN — no `npm install` needed.
-
-## License
-
-MIT
